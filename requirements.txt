@@ -1,0 +1,39 @@
+# =============================================================================
+# KSPHM-KIMM 2026 | Team: 포크착기
+# OS: Windows 10/11 64-bit / Linux Ubuntu 22.04
+# Python: 3.10+
+# =============================================================================
+
+# Core
+numpy>=1.24.0
+pandas>=1.5.0
+scipy>=1.10.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+lightgbm>=3.3.0
+xgboost>=1.7.0
+
+# Signal Processing
+PyWavelets>=1.4.0
+
+# Time Series Similarity
+dtaidistance>=2.3.0
+
+# TDMS File Reading (required if merged_features.csv is not pre-built)
+nptdms>=1.7.0
+
+# Excel Output
+openpyxl>=3.1.0
+
+# =============================================================================
+# Install all:
+#   pip install numpy pandas scipy scikit-learn lightgbm xgboost PyWavelets dtaidistance nptdms openpyxl
+#
+# Usage:
+#   python pipeline.py
+#   (default input/output: /data directory)
+#   (override: set KSPHM_BASE environment variable)
+# =============================================================================
+
+joblib>=1.2
