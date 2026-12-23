@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/pipeline.py
+!/requirements.txt
+!/docs/
+!/docs/technical-report.pdf
+!/docs/reproduction.md
+!/figures/
+!/figures/pipeline.png
+!/figures/score.png
+!/tests/
+!/tests/test_pipeline.py
